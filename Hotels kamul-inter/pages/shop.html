@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - Kamul Inter</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Header Bar -->
+    <div class="top-header">
+        <div class="container">
+            <div class="top-header-content">
+                <div class="help-text">
+                    Besoin d'aide ? Appelez-nous maintenant : 1800 456 7890
+                </div>
+                <div class="top-nav">
+                    <a href="our-story.html">Notre Histoire</a>
+                    <a href="news-awards.html">Actualités & Récompenses</a>
+                    <a href="login.html">Connexion</a>
+                    <a href="registration.html">Inscription</a>
+                    <div class="language-selector">
+                        <span>FR</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>Kamul Inter</h1>
+                    <p>Luxury stay</p>
+                </div>
+                <div class="nav-links">
+                    <a href="../index.html">Accueil</a>
+                    <a href="rooms.html">Chambres</a>
+                    <a href="pages.html">Pages</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="shop.html" class="active">Boutique</a>
+                    <a href="about-us.html">À Propos</a>
+                    <a href="contact-us.html">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <i class="fas fa-search search-icon"></i>
+                    <button class="book-now-btn">RÉSERVER MAINTENANT</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h2>Boutique Kamul Inter</h2>
+            <p>Découvrez notre collection exclusive de produits de luxe et souvenirs</p>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-filters">
+                <button class="filter-btn active" data-category="all">Tous</button>
+                <button class="filter-btn" data-category="souvenirs">Souvenirs</button>
+                <button class="filter-btn" data-category="luxury">Luxe</button>
+                <button class="filter-btn" data-category="spa">Spa</button>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card" data-category="souvenirs">
+                    <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Mug Kamul Inter">
+                    <h5>Mug Kamul Inter</h5>
+                    <p>Mug en porcelaine avec le logo de l'hôtel</p>
+                    <div class="price">25€</div>
+                    <button class="add-to-cart">AJOUTER AU PANIER</button>
+                </div>
+
+                <div class="product-card" data-category="luxury">
+                    <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Parfum d'Ambiance">
+                    <h5>Parfum d'Ambiance</h5>
+                    <p>Bougie parfumée aux notes de jasmin et vanille</p>
+                    <div class="price">45€</div>
+                    <button class="add-to-cart">AJOUTER AU PANIER</button>
+                </div>
+
+                <div class="product-card" data-category="spa">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Kit Spa">
+                    <h5>Kit Spa Premium</h5>
+                    <p>Collection complète de produits spa de luxe</p>
+                    <div class="price">89€</div>
+                    <button class="add-to-cart">AJOUTER AU PANIER</button>
+                </div>
+
+                <div class="product-card" data-category="souvenirs">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="T-shirt Kamul Inter">
+                    <h5>T-shirt Kamul Inter</h5>
+                    <p>T-shirt en coton bio avec design exclusif</p>
+                    <div class="price">35€</div>
+                    <button class="add-to-cart">AJOUTER AU PANIER</button>
+                </div>
+
+                <div class="product-card" data-category="luxury">
+                    <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Chocolats de Luxe">
+                    <h5>Chocolats de Luxe</h5>
+                    <p>Assortiment de chocolats artisanaux</p>
+                    <div class="price">55€</div>
+                    <button class="add-to-cart">AJOUTER AU PANIER</button>
+                </div>
+
+                <div class="product-card" data-category="spa">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Huiles Essentielles">
+                    <h5>Huiles Essentielles</h5>
+                    <p>Collection d'huiles essentielles bio</p>
+                    <div class="price">65€</div>
+                    <button class="add-to-cart">AJOUTER AU PANIER</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="../script.js"></script>
+</body>
+</html>
